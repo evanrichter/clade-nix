@@ -1,0 +1,8 @@
+Nix Derivation for Clade
+
+https://tibleiz.net/clade/
+
+Build
+=====
+
+nix-build -A clade
