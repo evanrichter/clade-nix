@@ -1,18 +1,18 @@
 {
   fetchurl,
   getopt,
+  gcc14Stdenv,
   libffi,
   libllvm,
   ncurses,
-  stdenv,
 }:
-stdenv.mkDerivation {
+gcc14Stdenv.mkDerivation {
   pname = "copper";
-  version = "0.9.0";
+  version = "11.1";
 
   src = fetchurl {
-    url = "https://tibleiz.net/download/copper-9.0-src.tar.gz";
-    hash = "sha256-P6CuAeO7y69uDvkivaSX/8EHkihgk3/Co7K0Skg4ApI=";
+    url = "https://tibleiz.net/download/copper-11.1-src.tar.gz";
+    hash = "sha256-NdDefKZdke3o3nJRtCsuZ2yu7HTZ4l5D2l1zC5q0gtI=";
   };
 
   buildInputs = [

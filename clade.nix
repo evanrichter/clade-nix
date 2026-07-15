@@ -8,11 +8,11 @@
 }:
 stdenv.mkDerivation {
   pname = "clade";
-  version = "0.9.0";
+  version = "0.10.0";
 
   src = fetchurl {
-    url = "https://tibleiz.net/download/clade-0.9-src.tar.gz";
-    hash = "sha256-D9OhEKLXgPsocUFuA4xfHYpwvJWChGU8+UsAmVjgXBo=";
+    url = "https://tibleiz.net/download/clade-0.10-src.tar.gz";
+    hash = "sha256-yQf9sAkAmiwU12ojb+n4tZ/68EJ7g0tdxksq9/Zqw6Y=";
   };
 
   nativeBuildInputs = [
